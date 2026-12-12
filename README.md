@@ -1,5 +1,5 @@
 
-An assorted collection of my USACO problem solutions over the past few years dumped into one repository
+An assorted collection of my USACO problem solutions (which were stored locally over the past few years) dumped into one repository
 
 This is a decently organized repository, but it has a bunch of solutions - most are complete, but not all.
 
